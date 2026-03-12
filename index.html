@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mood Based Todo - Home</title>
+    <link rel="stylesheet" href="./Styles/index.css" />
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <div class="logo" aria-hidden="true"></div>
+
+                <div class="welcome">
+                    <div class="welcome-title">Welcome</div>
+                    <div class="welcome-sub">Guest.</div>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <!-- Mood opens Mood Selector page (static for Module 2) -->
+                <a class="mood-pill" href="./Components/moodSelecterForm.html">
+                    <span class="mood-pill-label">Mood:</span>
+                    <span class="mood-pill-emoji">🙂</span>
+                </a>
+
+                <!-- Static icons (no JS yet) -->
+                <button class="icon-btn" type="button" aria-label="Weather">☁</button>
+                <button class="icon-btn" type="button" aria-label="Notifications">🔔</button>
+
+                <!-- Login opens Login page (static for Module 2) -->
+                <a class="icon-btn icon-link" href="./Components/loginForm.html" aria-label="Login">👤</a>
+            </div>
+        </header>
+
+        <!-- MAIN GRID -->
+        <main class="layout">
+
+            <!-- LEFT PANEL -->
+            <section class="panel panel-left">
+                <div class="panel-head">
+                    <div class="panel-head-text">
+                        <h1 class="title"><span class="accent">Ready</span> for Today?</h1>
+                        <p class="subtitle">You have 3 tasks planned for today</p>
+                    </div>
+
+                    <div class="panel-head-actions">
+                        <a class="btn btn-ghost" href="./Components/taskCreationForm.html">
+                            <span class="btn-plus" aria-hidden="true">+</span>
+                            Add Task
+                        </a>
+
+                        <button class="btn btn-green" type="button">Complete All</button>
+                        <button class="btn btn-green" type="button">Show Completed</button>
+                    </div>
+                </div>
+
+                <div class="inner-board">
+                    <div class="tasks">
+
+                        <article class="task">
+                            <div class="task-top">
+                                <div>
+                                    <div class="task-name">Run!</div>
+                                    <div class="task-mins">4 mins</div>
+                                </div>
+                                <div class="check" aria-hidden="true"></div>
+                            </div>
+                            <div class="task-time">1:21 PM</div>
+                        </article>
+
+                        <article class="task">
+                            <div class="task-top">
+                                <div>
+                                    <div class="task-name">Don’t Run</div>
+                                    <div class="task-mins">34 mins</div>
+                                </div>
+                                <div class="check" aria-hidden="true"></div>
+                            </div>
+                            <div class="task-time">12:34 AM</div>
+                        </article>
+
+                        <article class="task task-wide">
+                            <div class="task-top">
+                                <div>
+                                    <div class="task-name">Bake Brownies</div>
+                                    <div class="task-mins">809 mins</div>
+                                </div>
+                                <div class="check" aria-hidden="true"></div>
+                            </div>
+                            <div class="task-time">12:09 PM</div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT PANEL -->
+            <aside class="panel panel-right">
+                <div class="right-title">Suggested tasks</div>
+
+                <div class="suggestions">
+
+                    <article class="suggest">
+                        <div class="suggest-left">
+                            <div class="suggest-name orange">Read a Book</div>
+                            <div class="suggest-mins">45 mins</div>
+                            <div class="suggest-time">12:43 PM</div>
+                        </div>
+
+                        <div class="suggest-right">
+                            <div class="suggest-face" aria-hidden="true">😐</div>
+                            <div class="based">Based on</div>
+                            <div class="based-value orange">Mood</div>
+                            <div class="check small" aria-hidden="true"></div>
+                        </div>
+                    </article>
+
+                    <article class="suggest">
+                        <div class="suggest-left">
+                            <div class="suggest-name green">Meditation</div>
+                            <div class="suggest-mins">15 mins</div>
+                            <div class="suggest-time">12:43 PM</div>
+                        </div>
+
+                        <div class="suggest-right">
+                            <div class="suggest-cloud" aria-hidden="true"></div>
+                            <div class="based">Based on</div>
+                            <div class="based-value green">Weather - Mostly Cloudy</div>
+                            <div class="check small" aria-hidden="true"></div>
+                        </div>
+                    </article>
+
+                </div>
+            </aside>
+
+        </main>
+    </div>
+</body>
+
+</html>
